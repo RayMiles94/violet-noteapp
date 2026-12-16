@@ -1,0 +1,61 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.0)
+
+2026-12-16T10:43:42.559+01:00  INFO 20145 --- [gateway] [           main] app.GatewayApp                           : Starting GatewayApp v1.0 using Java 25.0.5.1 with PID 20145 (/home/raouf/Documents/dev/java/noteapp/gateway/target/gateway-1.0.jar started by raouf in /home/raouf/Documents/dev/java/noteapp)
+2026-12-16T10:43:42.565+01:00  INFO 20145 --- [gateway] [           main] app.GatewayApp                           : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T10:43:45.985+01:00  INFO 20145 --- [gateway] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b598327-316b-3697-b9e1-af2fb141dc6f
+2026-12-16T10:43:46.855+01:00  INFO 20145 --- [gateway] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-16T10:43:46.883+01:00  INFO 20145 --- [gateway] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-16T10:43:46.883+01:00  INFO 20145 --- [gateway] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-12-16T10:43:46.925+01:00  INFO 20145 --- [gateway] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3996 ms
+2026-12-16T10:43:49.367+01:00  INFO 20145 --- [gateway] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-12-16T10:43:50.125+01:00  WARN 20145 --- [gateway] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-16T10:43:50.391+01:00  INFO 20145 --- [gateway] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-16T10:43:50.518+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-16T10:43:50.528+01:00  INFO 20145 --- [gateway] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-16T10:43:50.561+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-16T10:43:50.564+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-16T10:43:50.564+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-16T10:43:50.564+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-16T10:43:50.565+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-16T10:43:50.566+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-16T10:43:50.567+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-16T10:43:52.379+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-16T10:43:52.386+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-16T10:43:52.394+01:00  INFO 20145 --- [gateway] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-16T10:43:52.403+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797414232402 with initial instances count: 0
+2026-12-16T10:43:52.411+01:00  INFO 20145 --- [gateway] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application GATEWAY with eureka with status UP
+2026-12-16T10:43:52.412+01:00  INFO 20145 --- [gateway] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414232412, current=UP, previous=STARTING]
+2026-12-16T10:43:52.417+01:00  INFO 20145 --- [gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/10.0.2.15:gateway:8080: registering service...
+2026-12-16T10:43:52.442+01:00  INFO 20145 --- [gateway] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-16T10:43:52.444+01:00  INFO 20145 --- [gateway] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8080
+2026-12-16T10:43:52.497+01:00  INFO 20145 --- [gateway] [           main] app.GatewayApp                           : Started GatewayApp in 11.154 seconds (process running for 12.175)
+2026-12-16T10:43:52.943+01:00  INFO 20145 --- [gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/10.0.2.15:gateway:8080 - registration status: 204
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-12-16T10:44:22.385+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-16T10:44:22.591+01:00  INFO 20145 --- [gateway] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-16T10:44:38.662+01:00  INFO 20145 --- [gateway] [0.1-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-16T10:44:38.663+01:00  INFO 20145 --- [gateway] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-16T10:44:38.670+01:00  INFO 20145 --- [gateway] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-12-16T10:47:40.978+01:00  INFO 20145 --- [gateway] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application GATEWAY with eureka with status DOWN
+2026-12-16T10:47:40.979+01:00  INFO 20145 --- [gateway] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414460979, current=DOWN, previous=UP]
+2026-12-16T10:47:40.980+01:00  INFO 20145 --- [gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/10.0.2.15:gateway:8080: registering service...
+2026-12-16T10:47:40.984+01:00  INFO 20145 --- [gateway] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-16T10:47:40.993+01:00  INFO 20145 --- [gateway] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-16T10:47:40.999+01:00  INFO 20145 --- [gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/10.0.2.15:gateway:8080 - registration status: 204
+2026-12-16T10:47:41.004+01:00  INFO 20145 --- [gateway] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-16T10:47:44.006+01:00  INFO 20145 --- [gateway] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-16T10:47:44.023+01:00  INFO 20145 --- [gateway] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/10.0.2.15:gateway:8080 - deregister  status: 200
+2026-12-16T10:47:44.023+01:00  INFO 20145 --- [gateway] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient

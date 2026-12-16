@@ -36,3 +36,10 @@ Allow about 30 seconds for services to register in Eureka (a 503 before that is 
 ## Limits (development setup)
 Set `APP_SECRET` (same value for gateway and user-service) and change the database passwords before any deployment.
 Block events are not sent through an outbox, so one can be lost if Kafka is down. No automated tests.
+
+## start the app
+`
+./start_microservice.sh
+tail -f logs/*.log          # follow the logs (Ctrl+C only stops tail)
+./stop_microservice.sh      # stop everything
+`
