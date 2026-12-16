@@ -1,0 +1,11 @@
+.wrap { max-width: 720px; }
+.top { background: linear-gradient(120deg, #3b0a75, #7c3aed); color: #fff; position: sticky; top: 0; z-index: 2; }
+h1 { font: 800 1.6rem 'Bricolage Grotesque', sans-serif; letter-spacing: -.02em; }
+h2 { font: 600 1.3rem 'Bricolage Grotesque', sans-serif; }
+.sheet { background: #fff; border: 1px solid #ddd0fa; border-radius: 4px 18px 18px 18px; padding: 1.1rem 1.25rem; }
+.composer { border: 2px solid #7c3aed; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1.08rem; }
+.thread { border-left: 3px solid #c4b5fd; padding-left: .9rem; }
+.btn-violet { --bs-btn-bg: #6d28d9; --bs-btn-border-color: #6d28d9; --bs-btn-color: #fff; --bs-btn-hover-bg: #5b21b6; --bs-btn-hover-color: #fff; --bs-btn-active-bg: #4c1d95; --bs-btn-active-color: #fff; --bs-btn-disabled-bg: #a78bfa; --bs-btn-disabled-color: #fff; --bs-btn-disabled-border-color: #a78bfa; }
+.btn-outline-violet { --bs-btn-color: #5b21b6; --bs-btn-border-color: #a78bfa; --bs-btn-hover-bg: #ede9fe; --bs-btn-hover-color: #4c1d95; --bs-btn-active-bg: #ddd6fe; --bs-btn-disabled-color: #7c6a9c; --bs-btn-disabled-border-color: #ddd0fa; }
+.btn-link { --bs-btn-color: #6d28d9; }

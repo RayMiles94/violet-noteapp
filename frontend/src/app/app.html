@@ -1,0 +1,81 @@
+<header class="top">
+  <div class="container wrap d-flex align-items-center gap-2 py-3">
+    @if (me(); as m) {
+      <button class="btn btn-light btn-sm" (click)="show('me')">{{ m.username }}</button>
+      <button class="btn btn-outline-light btn-sm" (click)="signOut()">Sign out</button>
+    } @else {
+      <button class="btn btn-light btn-sm" (click)="show('login')">Log in</button>
+      <button class="btn btn-outline-light btn-sm" (click)="show('register')">Sign up</button>
+    }
+    <h1 class="ms-auto mb-0">Violet Notes</h1>
+  </div>
+</header>
+
+<main class="container wrap py-4">
+  @if (error()) { <div class="alert alert-danger" role="alert">{{ error() }}</div> }
+
+  @if (panel() === 'login' || panel() === 'register') {
+    <form class="sheet mb-4" (ngSubmit)="submit()">
+      <input class="form-control mb-2" name="u" [(ngModel)]="username" placeholder="Username" aria-label="Username" autocomplete="username" required>
+      <input class="form-control mb-2" name="p" type="password" [(ngModel)]="password" placeholder="Password (8 characters or more)" aria-label="Password" required>
+      <button class="btn btn-violet">{{ panel() === 'login' ? 'Log in' : 'Sign up' }}</button>
+    </form>
+  }
+
+  @if (me(); as m) {
+    @if (panel() === 'me') {
+      <section class="sheet mb-4">
+        <h2>{{ m.username }}</h2>
+        <p class="mb-1">Following: {{ m.following.join(', ') || 'nobody yet' }}</p>
+        <p class="mb-0">Blocked:
+          @for (u of m.blocked; track u) {
+            <button class="btn btn-sm btn-outline-violet ms-1" (click)="relate(u, 'block', false)">Unblock {{ u }}</button>
+          } @empty { nobody }
+        </p>
+      </section>
+    }
+    <form class="sheet composer mb-4" (ngSubmit)="create()">
+      <textarea class="form-control mb-2" name="d" rows="3" maxlength="2000" [(ngModel)]="draft" placeholder="Write a note" aria-label="New note"></textarea>
+      <div class="d-flex justify-content-between align-items-center">
+        <label class="form-check"><input class="form-check-input" type="checkbox" name="f" [ngModel]="onlyFollowing()" (ngModelChange)="onlyFollowing.set($event)"> Only people I follow</label>
+        <button class="btn btn-violet" [disabled]="!draft.trim()">Post note</button>
+      </div>
+    </form>
+  }
+
+  @for (n of shown(); track n.id) {
+    <article class="sheet mb-3">
+      <div class="d-flex align-items-center gap-2 flex-wrap mb-2">
+        <strong>{{ n.author }}</strong>
+        <small class="text-secondary">{{ n.created | date:'medium' }}</small>
+        @if (me(); as m) {
+          @if (m.username !== n.author) {
+            @let follows = m.following.includes(n.author);
+            <button class="btn btn-sm btn-outline-violet ms-auto" (click)="relate(n.author, 'follow', !follows)">{{ follows ? 'Unfollow' : 'Follow' }}</button>
+            <button class="btn btn-sm btn-link text-danger" (click)="relate(n.author, 'block', true)">Block</button>
+          }
+        }
+      </div>
+      <p class="text">{{ n.text }}</p>
+      <div class="d-flex gap-2">
+        <button class="btn btn-sm" [class]="n.myVote === 1 ? 'btn-violet' : 'btn-outline-violet'" [disabled]="!me()" (click)="react(n, 1)">Like {{ n.likes }}</button>
+        <button class="btn btn-sm" [class]="n.myVote === -1 ? 'btn-violet' : 'btn-outline-violet'" [disabled]="!me()" (click)="react(n, -1)">Dislike {{ n.dislikes }}</button>
+        <button class="btn btn-sm btn-link ms-auto" (click)="toggleComments(n.id)" [attr.aria-expanded]="openNote() === n.id">Comments</button>
+      </div>
+      @if (openNote() === n.id) {
+        <div class="thread mt-3">
+          @for (c of comments(); track c.id) { <p class="mb-2"><strong>{{ c.author }}</strong> {{ c.text }}</p> }
+          @empty { <p class="text-secondary">No comments yet.</p> }
+          @if (me()) {
+            <form class="input-group" (ngSubmit)="comment(n.id)">
+              <input class="form-control" name="r" maxlength="1000" [(ngModel)]="reply" placeholder="Write a comment" aria-label="Comment">
+              <button class="btn btn-violet" [disabled]="!reply.trim()">Comment</button>
+            </form>
+          }
+        </div>
+      }
+    </article>
+  } @empty {
+    <p class="text-center text-secondary">No notes to show. Log in and write one.</p>
+  }
+</main>

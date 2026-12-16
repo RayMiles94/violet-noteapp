@@ -1,0 +1,26 @@
+server:
+  port: 8083
+  address: 127.0.0.1
+spring:
+  application:
+    name: comment-service
+  datasource:
+    url: jdbc:mariadb://localhost:3306/comments_db
+    username: noteapp
+    password: noteapp
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: comment-service
+      auto-offset-reset: earliest
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+    ip-address: 127.0.0.1
