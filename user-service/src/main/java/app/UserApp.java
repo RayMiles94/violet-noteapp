@@ -3,4 +3,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication 
-public class UserApp { public static void main(String[] a) { SpringApplication.run(UserApp.class, a); } }
+public class UserApp { 
+    public static void main(String[] a) { 
+        SpringApplication.run(UserApp.class, a);
+    } 
+}
