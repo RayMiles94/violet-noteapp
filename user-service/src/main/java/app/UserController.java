@@ -13,17 +13,27 @@ import org.springframework.web.server.ResponseStatusException;
 @RestController
 @RequestMapping("/api")
 public class UserController {
-    record Credentials(String username, String password) {}
-    record Session(String username, String token) {}
-    record Me(String username, List<String> following, List<String> blocked) {}
+    record Credentials(String username, String password) {
+    }
+
+    record Session(String username, String token) {
+    }
+
+    record Me(String username, List<String> following, List<String> blocked) {
+    }
 
     private final Accounts accounts;
     private final Relations relations;
-    private final KafkaTemplate<String,String> kafka;
+    private final KafkaTemplate<String, String> kafka;
     private final BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
-    @Value("${app.secret}") String secret;
+    @Value("${app.secret}")
+    String secret;
 
-    UserController(Accounts a, Relations r, KafkaTemplate<String,String> k) { accounts = a; relations = r; kafka = k; }
+    UserController(Accounts a, Relations r, KafkaTemplate<String, String> k) {
+        accounts = a;
+        relations = r;
+        kafka = k;
+    }
 
     @PostMapping("/auth/register")
     Session register(@RequestBody Credentials c) throws Exception {
@@ -31,7 +41,8 @@ public class UserController {
                 || c.password() == null || c.password().length() < 8 || c.password().getBytes().length > 72)
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid username or password");
         var name = c.username().toLowerCase();
-        if (accounts.existsById(name)) throw new ResponseStatusException(HttpStatus.CONFLICT);
+        if (accounts.existsById(name))
+            throw new ResponseStatusException(HttpStatus.CONFLICT);
         var a = new Account();
         a.username = name;
         a.passwordHash = encoder.encode(c.password());
@@ -55,13 +66,17 @@ public class UserController {
     /** type is follow or block; on=false undoes it. */
     @PutMapping("/users/{target}/{type}")
     Me relate(@RequestHeader("X-User") String me, @PathVariable String target,
-              @PathVariable String type, @RequestParam boolean on) {
+            @PathVariable String type, @RequestParam boolean on) {
         if (!List.of("follow", "block").contains(type) || target.equals(me) || !accounts.existsById(target))
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST);
         var r = new Relation(type, me, target);
-        if (on) relations.save(r); else relations.deleteById(r.id);
+        if (on)
+            relations.save(r);
+        else
+            relations.deleteById(r.id);
         if (type.equals("block")) {
-            if (on) relations.deleteById(new Relation("follow", me, target).id);
+            if (on)
+                relations.deleteById(new Relation("follow", me, target).id);
             kafka.send("blocks", me + ">" + target, me + ">" + target + ">" + on);
         }
         return me(me);
