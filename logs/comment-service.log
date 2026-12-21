@@ -8,22 +8,22 @@
 
  :: Spring Boot ::                (v4.0.0)
 
-2026-12-16T10:43:42.456+01:00  INFO 20144 --- [comment-service] [           main] app.CommentApp                           : Starting CommentApp v1.0 using Java 25.0.5.1 with PID 20144 (/home/raouf/Documents/dev/java/noteapp/comment-service/target/comment-service-1.0.jar started by raouf in /home/raouf/Documents/dev/java/noteapp)
-2026-12-16T10:43:42.469+01:00  INFO 20144 --- [comment-service] [           main] app.CommentApp                           : No active profile set, falling back to 1 default profile: "default"
-2026-12-16T10:43:45.034+01:00  INFO 20144 --- [comment-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-16T10:43:45.588+01:00  INFO 20144 --- [comment-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 513 ms. Found 2 JPA repository interfaces.
-2026-12-16T10:43:46.582+01:00  INFO 20144 --- [comment-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4d740a73-c8aa-398d-a193-d1c76f338224
-2026-12-16T10:43:47.927+01:00  INFO 20144 --- [comment-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8083 (http)
-2026-12-16T10:43:47.968+01:00  INFO 20144 --- [comment-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-16T10:43:47.969+01:00  INFO 20144 --- [comment-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
-2026-12-16T10:43:48.053+01:00  INFO 20144 --- [comment-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5163 ms
-2026-12-16T10:43:48.625+01:00  INFO 20144 --- [comment-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-12-16T10:43:48.854+01:00  INFO 20144 --- [comment-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
-2026-12-16T10:43:50.607+01:00  INFO 20144 --- [comment-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-16T10:43:50.903+01:00  INFO 20144 --- [comment-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-16T10:43:51.388+01:00  INFO 20144 --- [comment-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@4ede8888
-2026-12-16T10:43:51.392+01:00  INFO 20144 --- [comment-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-16T10:43:51.510+01:00  INFO 20144 --- [comment-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-19T16:21:27.069+01:00  INFO 38585 --- [comment-service] [           main] app.CommentApp                           : Starting CommentApp v1.0 using Java 25.0.5.1 with PID 38585 (/home/raouf/Documents/dev/java/noteapp/comment-service/target/comment-service-1.0.jar started by raouf in /home/raouf/Documents/dev/java/noteapp)
+2026-12-19T16:21:27.098+01:00  INFO 38585 --- [comment-service] [           main] app.CommentApp                           : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T16:21:31.707+01:00  INFO 38585 --- [comment-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19T16:21:32.339+01:00  INFO 38585 --- [comment-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 502 ms. Found 2 JPA repository interfaces.
+2026-12-19T16:21:33.185+01:00  INFO 38585 --- [comment-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4d740a73-c8aa-398d-a193-d1c76f338224
+2026-12-19T16:21:34.928+01:00  INFO 38585 --- [comment-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8083 (http)
+2026-12-19T16:21:34.994+01:00  INFO 38585 --- [comment-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T16:21:34.995+01:00  INFO 38585 --- [comment-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-12-19T16:21:35.099+01:00  INFO 38585 --- [comment-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 7664 ms
+2026-12-19T16:21:35.737+01:00  INFO 38585 --- [comment-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19T16:21:36.312+01:00  INFO 38585 --- [comment-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-19T16:21:38.220+01:00  INFO 38585 --- [comment-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-19T16:21:38.264+01:00  INFO 38585 --- [comment-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-19T16:21:38.394+01:00  INFO 38585 --- [comment-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@5f781173
+2026-12-19T16:21:38.396+01:00  INFO 38585 --- [comment-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-19T16:21:38.466+01:00  INFO 38585 --- [comment-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mariadb://localhost/comments_db?user=noteapp&password=***]
 	Database driver: MariaDB Connector/J
 	Database dialect: MariaDBDialect
@@ -35,32 +35,32 @@
 	Pool: DatasourceConnectionProviderImpl
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-16T10:43:54.306+01:00  INFO 20144 --- [comment-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-16T10:43:54.484+01:00  INFO 20144 --- [comment-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-16T10:43:54.904+01:00  INFO 20144 --- [comment-service] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-16T10:43:57.731+01:00  INFO 20144 --- [comment-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
-2026-12-16T10:43:57.871+01:00  WARN 20144 --- [comment-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-12-16T10:43:58.029+01:00  INFO 20144 --- [comment-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-12-16T10:43:58.056+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-12-16T10:43:58.059+01:00  INFO 20144 --- [comment-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-12-16T10:43:58.120+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-12-16T10:43:58.123+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-12-16T10:43:58.123+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-12-16T10:43:58.123+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-12-16T10:43:58.124+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-12-16T10:43:58.124+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-12-16T10:43:58.124+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-12-16T10:43:59.340+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-12-16T10:43:59.343+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-12-16T10:43:59.347+01:00  INFO 20144 --- [comment-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-12-16T10:43:59.353+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797414239352 with initial instances count: 0
-2026-12-16T10:43:59.359+01:00  INFO 20144 --- [comment-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application COMMENT-SERVICE with eureka with status UP
-2026-12-16T10:43:59.361+01:00  INFO 20144 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414239361, current=UP, previous=STARTING]
-2026-12-16T10:43:59.363+01:00  INFO 20144 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083: registering service...
-2026-12-16T10:43:59.394+01:00  INFO 20144 --- [comment-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8083 (http) with context path '/'
-2026-12-16T10:43:59.396+01:00  INFO 20144 --- [comment-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
-2026-12-16T10:43:59.561+01:00  INFO 20144 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - registration status: 204
-2026-12-16T10:43:59.573+01:00  INFO 20144 --- [comment-service] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+2026-12-19T16:21:39.428+01:00  INFO 38585 --- [comment-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-19T16:21:39.479+01:00  INFO 38585 --- [comment-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T16:21:39.554+01:00  INFO 38585 --- [comment-service] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-19T16:21:41.186+01:00  INFO 38585 --- [comment-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-12-19T16:21:41.301+01:00  WARN 38585 --- [comment-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-19T16:21:41.380+01:00  INFO 38585 --- [comment-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-19T16:21:41.404+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-19T16:21:41.407+01:00  INFO 38585 --- [comment-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-19T16:21:41.425+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-19T16:21:42.136+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-19T16:21:42.138+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-19T16:21:42.144+01:00  INFO 38585 --- [comment-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-19T16:21:42.147+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797693702146 with initial instances count: 0
+2026-12-19T16:21:42.152+01:00  INFO 38585 --- [comment-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application COMMENT-SERVICE with eureka with status UP
+2026-12-19T16:21:42.153+01:00  INFO 38585 --- [comment-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797693702153, current=UP, previous=STARTING]
+2026-12-19T16:21:42.154+01:00  INFO 38585 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083: registering service...
+2026-12-19T16:21:42.197+01:00  INFO 38585 --- [comment-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8083 (http) with context path '/'
+2026-12-19T16:21:42.201+01:00  INFO 38585 --- [comment-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
+2026-12-19T16:21:42.261+01:00  INFO 38585 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - registration status: 204
+2026-12-19T16:21:42.346+01:00  INFO 38585 --- [comment-service] [           main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
 	allow.auto.create.topics = true
 	auto.commit.interval.ms = 5000
 	auto.offset.reset = earliest
@@ -177,60 +177,61 @@
 	ssl.truststore.type = JKS
 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
 
-2026-12-16T10:43:59.626+01:00  INFO 20144 --- [comment-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
-2026-12-16T10:43:59.811+01:00  INFO 20144 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.1.1
-2026-12-16T10:43:59.812+01:00  INFO 20144 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: be816b82d25370ce
-2026-12-16T10:43:59.812+01:00  INFO 20144 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1797414239809
-2026-12-16T10:43:59.817+01:00  INFO 20144 --- [comment-service] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Subscribed to topic(s): blocks
-2026-12-16T10:43:59.854+01:00  INFO 20144 --- [comment-service] [           main] app.CommentApp                           : Started CommentApp in 18.635 seconds (process running for 19.532)
-2026-12-16T10:44:00.258+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Cluster ID: 5L6g3nShT-eMCtK--X86sw
-2026-12-16T10:44:00.260+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
-2026-12-16T10:44:00.262+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] (Re-)joining group
-2026-12-16T10:44:00.274+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: need to re-join with the given member-id: consumer-comment-service-1-eaf70496-afbc-442d-b995-eb0f7c1c783b
-2026-12-16T10:44:00.274+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] (Re-)joining group
-2026-12-16T10:44:03.278+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Successfully joined group with generation Generation{generationId=3, memberId='consumer-comment-service-1-eaf70496-afbc-442d-b995-eb0f7c1c783b', protocol='range'}
-2026-12-16T10:44:03.289+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Finished assignment for group at generation 3: {consumer-comment-service-1-eaf70496-afbc-442d-b995-eb0f7c1c783b=Assignment(partitions=[blocks-0])}
-2026-12-16T10:44:03.301+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Successfully synced group in generation Generation{generationId=3, memberId='consumer-comment-service-1-eaf70496-afbc-442d-b995-eb0f7c1c783b', protocol='range'}
-2026-12-16T10:44:03.303+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Notifying assignor about the new Assignment(partitions=[blocks-0])
-2026-12-16T10:44:03.306+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Adding newly assigned partitions: [blocks-0]
-2026-12-16T10:44:03.315+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Found no committed offset for partition blocks-0
-2026-12-16T10:44:03.333+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting offset for partition blocks-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=0}}.
-2026-12-16T10:44:03.334+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: partitions assigned: [blocks-0]
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
-2026-12-16T10:44:29.343+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-12-16T10:44:29.362+01:00  INFO 20144 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-12-16T10:45:06.103+01:00  INFO 20144 --- [comment-service] [0.1-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-16T10:45:06.103+01:00  INFO 20144 --- [comment-service] [0.1-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-16T10:45:06.104+01:00  INFO 20144 --- [comment-service] [0.1-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-12-16T10:47:44.077+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application COMMENT-SERVICE with eureka with status DOWN
-2026-12-16T10:47:44.078+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414464078, current=DOWN, previous=UP]
-2026-12-16T10:47:44.079+01:00  INFO 20144 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083: registering service...
-2026-12-16T10:47:44.088+01:00  INFO 20144 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - registration status: 204
-2026-12-16T10:47:44.089+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Revoke previously assigned partitions [blocks-0]
-2026-12-16T10:47:44.090+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: partitions revoked: [blocks-0]
-2026-12-16T10:47:44.091+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Member consumer-comment-service-1-eaf70496-afbc-442d-b995-eb0f7c1c783b sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false) due to the consumer unsubscribed from all topics
-2026-12-16T10:47:44.092+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting generation and member id due to: consumer pro-actively leaving the group
-2026-12-16T10:47:44.092+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: consumer pro-actively leaving the group
-2026-12-16T10:47:44.092+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Unsubscribed all topics or patterns and assigned partitions
-2026-12-16T10:47:44.095+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting generation and member id due to: consumer pro-actively leaving the group
-2026-12-16T10:47:44.096+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: consumer pro-actively leaving the group
-2026-12-16T10:47:44.413+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
-2026-12-16T10:47:44.413+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
-2026-12-16T10:47:44.413+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
-2026-12-16T10:47:44.413+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
-2026-12-16T10:47:44.425+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-comment-service-1 unregistered
-2026-12-16T10:47:44.426+01:00  INFO 20144 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: Consumer stopped
-2026-12-16T10:47:44.428+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-16T10:47:44.430+01:00  INFO 20144 --- [comment-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-16T10:47:44.437+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-16T10:47:44.440+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-16T10:47:44.449+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-16T10:47:44.450+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
-2026-12-16T10:47:47.458+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
-2026-12-16T10:47:47.471+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - deregister  status: 200
-2026-12-16T10:47:47.471+01:00  INFO 20144 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-19T16:21:42.468+01:00  INFO 38585 --- [comment-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-19T16:21:42.695+01:00  INFO 38585 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 4.1.1
+2026-12-19T16:21:42.696+01:00  INFO 38585 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: be816b82d25370ce
+2026-12-19T16:21:42.696+01:00  INFO 38585 --- [comment-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1797693702694
+2026-12-19T16:21:42.698+01:00  INFO 38585 --- [comment-service] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Subscribed to topic(s): blocks
+2026-12-19T16:21:42.714+01:00  INFO 38585 --- [comment-service] [           main] app.CommentApp                           : Started CommentApp in 17.943 seconds (process running for 20.175)
+2026-12-19T16:21:43.009+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-19T16:21:43.010+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false)
+2026-12-19T16:21:43.013+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] (Re-)joining group
+2026-12-19T16:21:43.026+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: need to re-join with the given member-id: consumer-comment-service-1-eb21719c-7d9f-40d9-bee3-6af16493209e
+2026-12-19T16:21:43.026+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] (Re-)joining group
+2026-12-19T16:21:46.031+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Successfully joined group with generation Generation{generationId=3, memberId='consumer-comment-service-1-eb21719c-7d9f-40d9-bee3-6af16493209e', protocol='range'}
+2026-12-19T16:21:46.039+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Finished assignment for group at generation 3: {consumer-comment-service-1-eb21719c-7d9f-40d9-bee3-6af16493209e=Assignment(partitions=[blocks-0])}
+2026-12-19T16:21:46.051+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Successfully synced group in generation Generation{generationId=3, memberId='consumer-comment-service-1-eb21719c-7d9f-40d9-bee3-6af16493209e', protocol='range'}
+2026-12-19T16:21:46.052+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Notifying assignor about the new Assignment(partitions=[blocks-0])
+2026-12-19T16:21:46.054+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Adding newly assigned partitions: [blocks-0]
+2026-12-19T16:21:46.063+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Found no committed offset for partition blocks-0
+2026-12-19T16:21:46.076+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting offset for partition blocks-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+2026-12-19T16:21:46.076+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: partitions assigned: [blocks-0]
+2026-12-19T16:21:54.754+01:00  INFO 38585 --- [comment-service] [0.1-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-19T16:21:54.754+01:00  INFO 38585 --- [comment-service] [0.1-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-19T16:21:54.756+01:00  INFO 38585 --- [comment-service] [0.1-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-19T16:22:12.139+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-19T16:22:12.140+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-19T16:22:12.140+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-19T16:22:12.140+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-19T16:22:12.141+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-19T16:22:12.141+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-12-19T16:22:12.141+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-19T16:22:12.211+01:00  INFO 38585 --- [comment-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-19T16:26:41.430+01:00  INFO 38585 --- [comment-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-19T16:26:59.370+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application COMMENT-SERVICE with eureka with status DOWN
+2026-12-19T16:26:59.370+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797694019370, current=DOWN, previous=UP]
+2026-12-19T16:26:59.373+01:00  INFO 38585 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083: registering service...
+2026-12-19T16:26:59.376+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Revoke previously assigned partitions [blocks-0]
+2026-12-19T16:26:59.377+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: partitions revoked: [blocks-0]
+2026-12-19T16:26:59.378+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Member consumer-comment-service-1-eb21719c-7d9f-40d9-bee3-6af16493209e sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null isFenced: false) due to the consumer unsubscribed from all topics
+2026-12-19T16:26:59.381+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-19T16:26:59.381+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: consumer pro-actively leaving the group
+2026-12-19T16:26:59.382+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Unsubscribed all topics or patterns and assigned partitions
+2026-12-19T16:26:59.383+01:00  INFO 38585 --- [comment-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - registration status: 204
+2026-12-19T16:26:59.387+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-19T16:26:59.387+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-comment-service-1, groupId=comment-service] Request joining group due to: consumer pro-actively leaving the group
+2026-12-19T16:26:59.393+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-19T16:26:59.393+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-19T16:26:59.393+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-19T16:26:59.393+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-19T16:26:59.400+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-comment-service-1 unregistered
+2026-12-19T16:26:59.400+01:00  INFO 38585 --- [comment-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : comment-service: Consumer stopped
+2026-12-19T16:26:59.402+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-19T16:26:59.403+01:00  INFO 38585 --- [comment-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-19T16:26:59.407+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T16:26:59.408+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-19T16:26:59.412+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-19T16:26:59.413+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-19T16:27:02.414+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-19T16:27:02.437+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_COMMENT-SERVICE/10.0.2.15:comment-service:8083 - deregister  status: 200
+2026-12-19T16:27:02.438+01:00  INFO 38585 --- [comment-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient

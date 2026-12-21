@@ -14,7 +14,9 @@ import org.springframework.web.filter.OncePerRequestFilter;
 /** Verifies the token and is the only source of the X-User header. */
 @Component
 public class AuthFilter extends OncePerRequestFilter {
-    @Value("${app.secret}") String secret;
+    
+    @Value("${app.secret}")
+    String secret;
 
     @Override
     protected void doFilterInternal(HttpServletRequest req, HttpServletResponse res, FilterChain chain)
@@ -28,17 +30,24 @@ public class AuthFilter extends OncePerRequestFilter {
             return;
         }
         chain.doFilter(new HttpServletRequestWrapper(req) {
-            @Override public String getHeader(String n) {
+            @Override
+            public String getHeader(String n) {
                 return n.equalsIgnoreCase("X-User") ? user : super.getHeader(n);
             }
-            @Override public Enumeration<String> getHeaders(String n) {
-                if (!n.equalsIgnoreCase("X-User")) return super.getHeaders(n);
+
+            @Override
+            public Enumeration<String> getHeaders(String n) {
+                if (!n.equalsIgnoreCase("X-User"))
+                    return super.getHeaders(n);
                 return Collections.enumeration(user == null ? List.of() : List.of(user));
             }
-            @Override public Enumeration<String> getHeaderNames() {
+
+            @Override
+            public Enumeration<String> getHeaderNames() {
                 var names = new ArrayList<>(Collections.list(super.getHeaderNames()));
                 names.removeIf(n -> n.equalsIgnoreCase("X-User"));
-                if (user != null) names.add("X-User");
+                if (user != null)
+                    names.add("X-User");
                 return Collections.enumeration(names);
             }
         }, res);
@@ -49,7 +58,8 @@ public class AuthFilter extends OncePerRequestFilter {
             var p = header.substring(7).split("\\.");
             var mac = Mac.getInstance("HmacSHA256");
             mac.init(new SecretKeySpec(secret.getBytes(), "HmacSHA256"));
-            if (!MessageDigest.isEqual(mac.doFinal(p[0].getBytes()), Base64.getUrlDecoder().decode(p[1]))) return null;
+            if (!MessageDigest.isEqual(mac.doFinal(p[0].getBytes()), Base64.getUrlDecoder().decode(p[1])))
+                return null;
             var data = new String(Base64.getUrlDecoder().decode(p[0])).split(":");
             return Long.parseLong(data[1]) > System.currentTimeMillis() ? data[0] : null;
         } catch (Exception e) {

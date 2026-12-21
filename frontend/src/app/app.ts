@@ -31,8 +31,10 @@ export class App {
       if (sessionStorage.getItem('token')) this.signOut();
       this.error.set('Your session ended. Log in again.');
     }
-    else this.error.set(({ 400: 'Check what you entered.', 401: 'Wrong username or password.',
-      403: 'You cannot do that with this user.', 409: 'That username is taken.' } as Record<number, string>)[e.status]
+    else this.error.set(({
+      400: 'Check what you entered.', 401: 'Wrong username or password.',
+      403: 'You cannot do that with this user.', 409: 'That username is taken.'
+    } as Record<number, string>)[e.status]
       ?? 'The server is not reachable. Try again in a moment.');
   };
 
@@ -44,10 +46,12 @@ export class App {
   submit() {
     this.error.set('');
     this.http.post<{ token: string }>(`/api/auth/${this.panel()}`, { username: this.username, password: this.password })
-      .subscribe({ next: s => {
-        sessionStorage.setItem('token', s.token);
-        this.password = ''; this.panel.set(null); this.loadMe(); this.load();
-      }, error: this.fail });
+      .subscribe({
+        next: s => {
+          sessionStorage.setItem('token', s.token);
+          this.password = ''; this.panel.set(null); this.loadMe(); this.load();
+        }, error: this.fail
+      });
   }
 
   signOut() {
@@ -66,11 +70,13 @@ export class App {
   }
 
   relate(user: string, type: 'follow' | 'block', on: boolean) {
-    this.http.put<Me>(`/api/users/${user}/${type}?on=${on}`, {}).subscribe({ next: m => {
-      this.me.set(m);
-      // blocks reach the note service through Kafka, so reload shortly after
-      if (type === 'block') setTimeout(() => this.load(), 1000);
-    }, error: this.fail });
+    this.http.put<Me>(`/api/users/${user}/${type}?on=${on}`, {}).subscribe({
+      next: m => {
+        this.me.set(m);
+        // blocks reach the note service through Kafka, so reload shortly after
+        if (type === 'block') setTimeout(() => this.load(), 1000);
+      }, error: this.fail
+    });
   }
 
   toggleComments(id: number) {

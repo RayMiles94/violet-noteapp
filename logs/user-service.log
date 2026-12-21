@@ -8,22 +8,22 @@
 
  :: Spring Boot ::                (v4.0.0)
 
-2026-12-16T10:43:43.052+01:00  INFO 20142 --- [user-service] [           main] app.UserApp                              : Starting UserApp v1.0 using Java 25.0.5.1 with PID 20142 (/home/raouf/Documents/dev/java/noteapp/user-service/target/user-service-1.0.jar started by raouf in /home/raouf/Documents/dev/java/noteapp)
-2026-12-16T10:43:43.074+01:00  INFO 20142 --- [user-service] [           main] app.UserApp                              : No active profile set, falling back to 1 default profile: "default"
-2026-12-16T10:43:46.372+01:00  INFO 20142 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-16T10:43:46.744+01:00  INFO 20142 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 346 ms. Found 2 JPA repository interfaces.
-2026-12-16T10:43:47.429+01:00  INFO 20142 --- [user-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2308a3dd-6ab3-35f0-8433-6c58b7efc814
-2026-12-16T10:43:48.883+01:00  INFO 20142 --- [user-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
-2026-12-16T10:43:48.915+01:00  INFO 20142 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-16T10:43:48.916+01:00  INFO 20142 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
-2026-12-16T10:43:48.971+01:00  INFO 20142 --- [user-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5668 ms
-2026-12-16T10:43:49.394+01:00  INFO 20142 --- [user-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-12-16T10:43:49.557+01:00  INFO 20142 --- [user-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
-2026-12-16T10:43:51.949+01:00  INFO 20142 --- [user-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-16T10:43:52.040+01:00  INFO 20142 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-16T10:43:52.278+01:00  INFO 20142 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@652f26da
-2026-12-16T10:43:52.291+01:00  INFO 20142 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-16T10:43:52.494+01:00  INFO 20142 --- [user-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-19T16:21:27.666+01:00  INFO 38583 --- [user-service] [           main] app.UserApp                              : Starting UserApp v1.0 using Java 25.0.5.1 with PID 38583 (/home/raouf/Documents/dev/java/noteapp/user-service/target/user-service-1.0.jar started by raouf in /home/raouf/Documents/dev/java/noteapp)
+2026-12-19T16:21:27.690+01:00  INFO 38583 --- [user-service] [           main] app.UserApp                              : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T16:21:31.024+01:00  INFO 38583 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19T16:21:31.973+01:00  INFO 38583 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 908 ms. Found 2 JPA repository interfaces.
+2026-12-19T16:21:32.899+01:00  INFO 38583 --- [user-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2308a3dd-6ab3-35f0-8433-6c58b7efc814
+2026-12-19T16:21:33.908+01:00  INFO 38583 --- [user-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-19T16:21:33.925+01:00  INFO 38583 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T16:21:33.925+01:00  INFO 38583 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-12-19T16:21:33.955+01:00  INFO 38583 --- [user-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5940 ms
+2026-12-19T16:21:34.324+01:00  INFO 38583 --- [user-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19T16:21:34.492+01:00  INFO 38583 --- [user-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-19T16:21:37.335+01:00  INFO 38583 --- [user-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-19T16:21:37.591+01:00  INFO 38583 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-19T16:21:37.964+01:00  INFO 38583 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@4e671ef
+2026-12-19T16:21:37.966+01:00  INFO 38583 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-19T16:21:38.062+01:00  INFO 38583 --- [user-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mariadb://localhost/users_db?user=noteapp&password=***]
 	Database driver: MariaDB Connector/J
 	Database dialect: MariaDBDialect
@@ -35,53 +35,51 @@
 	Pool: DatasourceConnectionProviderImpl
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-16T10:43:54.636+01:00  INFO 20142 --- [user-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-16T10:43:54.834+01:00  INFO 20142 --- [user-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-16T10:43:55.378+01:00  INFO 20142 --- [user-service] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-16T10:43:58.577+01:00  INFO 20142 --- [user-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
-2026-12-16T10:43:58.792+01:00  WARN 20142 --- [user-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2026-12-16T10:43:58.851+01:00  INFO 20142 --- [user-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2026-12-16T10:43:58.915+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2026-12-16T10:43:58.920+01:00  INFO 20142 --- [user-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2026-12-16T10:43:58.932+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2026-12-16T10:43:58.933+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-12-16T10:43:59.671+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-12-16T10:43:59.672+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2026-12-16T10:43:59.673+01:00  INFO 20142 --- [user-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2026-12-16T10:43:59.675+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797414239674 with initial instances count: 0
-2026-12-16T10:43:59.679+01:00  INFO 20142 --- [user-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
-2026-12-16T10:43:59.680+01:00  INFO 20142 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414239680, current=UP, previous=STARTING]
-2026-12-16T10:43:59.683+01:00  INFO 20142 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081: registering service...
-2026-12-16T10:43:59.729+01:00  INFO 20142 --- [user-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
-2026-12-16T10:43:59.731+01:00  INFO 20142 --- [user-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
-2026-12-16T10:43:59.779+01:00  INFO 20142 --- [user-service] [           main] app.UserApp                              : Started UserApp in 18.419 seconds (process running for 19.458)
-2026-12-16T10:43:59.787+01:00  INFO 20142 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - registration status: 204
-2026-12-16T10:44:29.673+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
-2026-12-16T10:44:29.674+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2026-12-16T10:44:29.696+01:00  INFO 20142 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2026-12-16T10:44:54.973+01:00  INFO 20142 --- [user-service] [0.1-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-16T10:44:54.973+01:00  INFO 20142 --- [user-service] [0.1-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-16T10:44:54.976+01:00  INFO 20142 --- [user-service] [0.1-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
-2026-12-16T10:47:52.426+01:00  INFO 20142 --- [user-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application USER-SERVICE with eureka with status DOWN
-2026-12-16T10:47:52.427+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797414472427, current=DOWN, previous=UP]
-2026-12-16T10:47:52.427+01:00  INFO 20142 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081: registering service...
-2026-12-16T10:47:52.447+01:00  INFO 20142 --- [user-service] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-16T10:47:52.460+01:00  INFO 20142 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - registration status: 204
-2026-12-16T10:47:52.460+01:00  INFO 20142 --- [user-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-16T10:47:52.477+01:00  INFO 20142 --- [user-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-16T10:47:52.486+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-16T10:47:52.502+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-16T10:47:52.504+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
-2026-12-16T10:47:55.509+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
-2026-12-16T10:47:55.538+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - deregister  status: 200
-2026-12-16T10:47:55.538+01:00  INFO 20142 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-19T16:21:39.135+01:00  INFO 38583 --- [user-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-19T16:21:39.196+01:00  INFO 38583 --- [user-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T16:21:39.346+01:00  INFO 38583 --- [user-service] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-19T16:21:41.241+01:00  INFO 38583 --- [user-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-12-19T16:21:41.328+01:00  WARN 38583 --- [user-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-19T16:21:41.377+01:00  INFO 38583 --- [user-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-19T16:21:41.421+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-19T16:21:41.428+01:00  INFO 38583 --- [user-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-19T16:21:41.443+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-19T16:21:42.283+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-19T16:21:42.284+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-19T16:21:42.287+01:00  INFO 38583 --- [user-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-19T16:21:42.290+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797693702288 with initial instances count: 0
+2026-12-19T16:21:42.315+01:00  INFO 38583 --- [user-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2026-12-19T16:21:42.316+01:00  INFO 38583 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797693702316, current=UP, previous=STARTING]
+2026-12-19T16:21:42.321+01:00  INFO 38583 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081: registering service...
+2026-12-19T16:21:42.397+01:00  INFO 38583 --- [user-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-19T16:21:42.405+01:00  INFO 38583 --- [user-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2026-12-19T16:21:42.418+01:00  INFO 38583 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - registration status: 204
+2026-12-19T16:21:42.447+01:00  INFO 38583 --- [user-service] [           main] app.UserApp                              : Started UserApp in 17.552 seconds (process running for 19.908)
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-12-19T16:22:12.288+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-19T16:22:12.333+01:00  INFO 38583 --- [user-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-19T16:26:41.446+01:00  INFO 38583 --- [user-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-19T16:27:07.698+01:00  INFO 38583 --- [user-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application USER-SERVICE with eureka with status DOWN
+2026-12-19T16:27:07.698+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797694027698, current=DOWN, previous=UP]
+2026-12-19T16:27:07.700+01:00  INFO 38583 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081: registering service...
+2026-12-19T16:27:07.704+01:00  INFO 38583 --- [user-service] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-19T16:27:07.707+01:00  INFO 38583 --- [user-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-19T16:27:07.712+01:00  INFO 38583 --- [user-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - registration status: 204
+2026-12-19T16:27:07.718+01:00  INFO 38583 --- [user-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T16:27:07.724+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-19T16:27:07.729+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-19T16:27:07.730+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-19T16:27:10.740+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-19T16:27:10.751+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/10.0.2.15:user-service:8081 - deregister  status: 200
+2026-12-19T16:27:10.751+01:00  INFO 38583 --- [user-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient

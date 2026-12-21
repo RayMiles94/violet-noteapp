@@ -1,7 +1,34 @@
-<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>
-<parent><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-parent</artifactId><version>4.0.0</version></parent>
-<groupId>app</groupId><artifactId>noteapp</artifactId><version>1.0</version><packaging>pom</packaging>
-<properties><java.version>25</java.version></properties>
-<modules><module>common</module><module>eureka-server</module><module>gateway</module><module>user-service</module><module>note-service</module><module>comment-service</module></modules>
-<dependencyManagement><dependencies><dependency><groupId>org.springframework.cloud</groupId><artifactId>spring-cloud-dependencies</artifactId><version>2025.1.0</version><type>pom</type><scope>import</scope></dependency></dependencies></dependencyManagement>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.0</version>
+    </parent>
+    <groupId>app</groupId>
+    <artifactId>noteapp</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+    <properties>
+        <java.version>25</java.version>
+    </properties>
+    <modules>
+        <module>common</module>
+        <module>eureka-server</module>
+        <module>gateway</module>
+        <module>user-service</module>
+        <module>note-service</module>
+        <module>comment-service</module>
+    </modules>
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-dependencies</artifactId>
+                <version>2025.1.0</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 </project>
